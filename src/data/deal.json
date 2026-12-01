@@ -14,6 +14,10 @@
       {
         "grade": "common",
         "drop": "packBag"
+      },
+      {
+        "grade": "rare",
+        "drop": "homework"
       }
     ]
   },
